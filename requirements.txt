@@ -1,0 +1,17 @@
+# requirements.txt — Part 1 (core app + data handling)
+# Forecasting-specific libraries (statsmodels, prophet, scikit-learn) will be
+# added in Part 2 once we start building the actual models.
+
+streamlit        # The dashboard framework itself
+pandas             # Data loading, cleaning, and manipulation
+numpy            # Numerical operations pandas relies on under the hood
+plotly             # Interactive charts (better than matplotlib for a dashboard —
+                            # supports hover tooltips, zoom, and looks more "product-grade")
+python-dateutil     # Robust date parsing — Rossmann's date column will need this
+
+# requirements.txt — Part 2 (forecasting models, added on top of Part 1)
+statsmodels      # Holt-Winters Exponential Smoothing
+prophet           # Facebook Prophet model (Step 9, coming next)
+scikit-learn      # will use later for XGBoost feature prep / metrics utilities
+plotly
+nbformat

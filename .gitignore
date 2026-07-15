@@ -1,0 +1,22 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Data (raw datasets shouldn't live in git — too large, and often licensed)
+data/*.csv
+data/*.zip
+
+# Streamlit
+.streamlit/secrets.toml
+
+# OS/editor noise
+.DS_Store
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Streamlit agent skills (environment-specific symlinks)
+.agents/skills/developing-with-streamlit/
+.claude/skills/developing-with-streamlit/
